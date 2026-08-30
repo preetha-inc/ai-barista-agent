@@ -6,6 +6,8 @@ A customer-facing AI recommendation agent built using Google ADK, Gemini, Firest
 
 [View the deployed application](https://coffee-barista-a53szzh65q-el.a.run.app/)
 
+![AI Barista Agent Demo](assets/ai-barista-demo.png)
+
 ## Overview
 
 The AI Barista Agent provides personalized coffee recommendations using Retrieval-Augmented Generation (RAG). It retrieves relevant menu items from Firestore using vector similarity search and passes the retrieved data to Gemini to generate responses grounded in the current menu.
